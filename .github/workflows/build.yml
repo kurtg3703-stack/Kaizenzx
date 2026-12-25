@@ -9,7 +9,6 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-          cache: maven
       - run: unzip -o "*.zip"
       - run: mvn -B -f KaizenMarket/pom.xml package
       - uses: actions/upload-artifact@v4
